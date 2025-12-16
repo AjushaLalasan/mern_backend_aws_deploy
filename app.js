@@ -11,7 +11,7 @@ app.use(
   cors({
     origin: "*", // All reuqests from any origin are allowed
     methods: ["GET", "POST", "PUT", "DELETE"],
-    credentials: true,
+    // credentials: true,
   })
 );
 
